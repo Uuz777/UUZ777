@@ -3,7 +3,7 @@
 Electrical Engineering student who likes building things that move, fly, and think.
 
 ### 🔧 What I'm working on
-- **QUADCOPTER** — a 5-inch quadcopter with my own ESP32 flight controller firmware and an MPU6050 IMU. → [QUADCOPTER](https://github.com/Uuz777/QUADCOPTER)
+- **QUADCOPTER** — an F450 quadcopter with my own ESP32 flight controller firmware and an MPU6050 IMU. → [QUADCOPTER](https://github.com/Uuz777/QUADCOPTER)
 
 ### 🧠 Interests
 Embedded systems · Control systems (PID, sensor fusion) · Drones & robotics · PCB and electronics design
